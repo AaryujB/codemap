@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #020617;
+}
+
+/* React Flow customization */
+.react-flow__node {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__edge-path {
+  stroke-width: 1.5;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Prose for markdown */
+.prose-dark {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+.prose-dark h1, .prose-dark h2, .prose-dark h3 {
+  color: #f1f5f9;
+  font-family: 'Space Grotesk', sans-serif;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+.prose-dark p {
+  margin-bottom: 1em;
+}
+.prose-dark code {
+  background: #1e293b;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+}
+.prose-dark strong {
+  color: #e2e8f0;
+}

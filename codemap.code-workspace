@@ -1,0 +1,13 @@
+{
+  "folders": [
+    { "path": "backend", "name": "Backend (FastAPI)" },
+    { "path": "frontend", "name": "Frontend (React)" }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "./backend/venv/bin/python",
+    "editor.formatOnSave": true,
+    "python.formatting.provider": "black",
+    "editor.tabSize": 2,
+    "[python]": { "editor.tabSize": 4 }
+  }
+}
